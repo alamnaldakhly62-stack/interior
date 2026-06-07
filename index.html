@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo',sans-serif;
+
+    /* صورة الخلفية */
+    background-image:url('img_20260607_020804.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    width:90%;
+    max-width:380px;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(5px);
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.25);
+    text-align:center;
+}
+
+.system-title{
+    font-size:20px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:15px;
+}
+
+/* الشعار */
+.logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #ddd;
+    background:#fff;
+    margin:0 auto 15px;
+    display:block;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.form-group{
+    text-align:right;
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:600;
+    color:#444;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#4a90e2;
+}
+
+.btn-login{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    background:#c0ce04;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-login:hover{
+    background:#3f7fd4;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="system-title">
+        نظام رقمي لإدارة ألارشيفات السريه
+    </div>
+
+    <!-- ضع صورة الشعار باسم logo.jpg -->
+    <img src="Screenshot_2026-06-07-00-48-56-04_680d03679600f7af0b4c700c6b270fe7.jpg" alt="الشعار" class="logo">
+
+    <h2>تسجيل الدخول</h2>
+
+    <form onsubmit="return login(event)">
+
+        <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">كلمة السر</label>
+            <input type="password" id="password" required>
+        </div>
+
+        <button type="submit" class="btn-login">
+            تسجيل الدخول
+        </button>
+
+    </form>
+
+</div>
+
+<script>
+function login(event){
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+
+    if (
+        email === "1mrr.mrr20@gmail.com" &&
+        password === "19701970"
+    ) {
+        window.location.href =
+        "https://drive.google.com/file/d/1zsjPS0m_wOfwNWz2njeQkpCbX2cUUDvH/view?usp=drivesdk";
+    } else {
+        alert("بيانات الدخول غير صحيحة");
+    }
+
+    return false;
+}
+</script>
+
+</body>
+</html>
